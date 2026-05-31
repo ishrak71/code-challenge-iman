@@ -1,28 +1,28 @@
-export interface User {
+export type User = {
   id: string;
   email: string;
   name: string;
   createdAt: string;
   updatedAt: string;
-}
+};
 
-export interface CreateUserPayload {
+export type CreateUserPayload = {
   email: string;
   name: string;
   password: string;
-}
+};
 
-export interface UpdateUserPayload {
+export type UpdateUserPayload = {
   name?: string;
   email?: string;
-}
+};
 
-export interface LoginPayload {
+export type LoginPayload = {
   email: string;
   password: string;
-}
+};
 
-export interface AuthTokens {
+export type AuthTokens = {
   accessToken: string;
   refreshToken: string;
-}
+};
