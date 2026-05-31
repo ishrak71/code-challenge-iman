@@ -1,1 +1,2 @@
-export type { LoginPayload, AuthTokens, User } from '@/types'
+export type { LoginPayload, AuthTokens } from '@/types/auth'
+export type { User } from '@/types/user'

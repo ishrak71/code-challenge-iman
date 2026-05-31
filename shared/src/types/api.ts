@@ -1,11 +1,11 @@
-export interface ApiResponse<T = unknown> {
+export type ApiResponse<T = unknown> = {
   data: T;
   message: string;
   success: boolean;
-}
+};
 
-export interface ApiError {
+export type ApiError = {
   message: string;
   statusCode: number;
   errors?: Record<string, string[]>;
-}
+};
