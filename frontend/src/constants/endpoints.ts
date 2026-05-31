@@ -8,4 +8,8 @@ export const ENDPOINTS = {
     BASE:  '/users',
     BY_ID: (id: string) => `/users/${id}`,
   },
+  EXTERNAL: {
+    GEOCODING: 'https://geocoding-api.open-meteo.com/v1/search',
+    WEATHER:   'https://api.open-meteo.com/v1/forecast',
+  },
 } as const
