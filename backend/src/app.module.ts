@@ -3,6 +3,7 @@ import { ConfigModule } from '@nestjs/config'
 import { DatabaseModule } from './database/database.module'
 import { UsersModule } from './modules/users/users.module'
 import { AuthModule } from './modules/auth/auth.module'
+import { MessagesModule } from './modules/messages/messages.module'
 import configuration from './config/configuration'
 
 @Module({
@@ -11,6 +12,7 @@ import configuration from './config/configuration'
     DatabaseModule,
     UsersModule,
     AuthModule,
+    MessagesModule,
   ],
 })
 export class AppModule {}
